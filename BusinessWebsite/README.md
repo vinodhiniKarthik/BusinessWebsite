@@ -104,6 +104,16 @@ To receive actual messages, configure a valid form service endpoint in `js/conta
 ## Screenshots
 
 Screenshots of the completed website will be added here.
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/Home.jpeg)
+
+### About Page
+![About Page](screenshots/About.jpeg)
+
+### Services Page
+![Services Page](screenshots/Services.jpeg)
 
 ## Testing
 
